@@ -1,0 +1,20 @@
+[
+  {
+    "id": "cl-001",
+    "name": "Priya & Nikhil",
+    "email": "priya.nikhil@example.com",
+    "phone": "9876501234",
+    "albumCode": "PRN2026",
+    "bookings": ["bk-001"],
+    "password": "client@123"
+  },
+  {
+    "id": "cl-002",
+    "name": "Vandana Pawar",
+    "email": "vandana@example.com",
+    "phone": "9765331122",
+    "albumCode": "VDN2026",
+    "bookings": ["bk-002"],
+    "password": "client@123"
+  }
+]

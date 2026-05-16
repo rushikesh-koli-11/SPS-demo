@@ -1,0 +1,23 @@
+[
+  {
+    "id": "r-001",
+    "name": "Ankita Deshpande",
+    "message": "Fast delivery and top-notch editing quality.",
+    "visible": true,
+    "rating": 5
+  },
+  {
+    "id": "r-002",
+    "name": "Sameer Shinde",
+    "message": "Our corporate event coverage was very professional.",
+    "visible": true,
+    "rating": 4
+  },
+  {
+    "id": "r-003",
+    "name": "Pooja More",
+    "message": "Album quality and candid shots were exceptional.",
+    "visible": true,
+    "rating": 5
+  }
+]

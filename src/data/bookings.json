@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bk-001",
+    "name": "Kunal Joshi",
+    "phone": "9850157441",
+    "service": "Wedding Photography",
+    "date": "2026-06-12",
+    "status": "Confirmed",
+    "notes": "Need candid-focused team"
+  },
+  {
+    "id": "bk-002",
+    "name": "Vandana Pawar",
+    "phone": "9765331122",
+    "service": "Maternity Portraits",
+    "date": "2026-05-28",
+    "status": "Pending",
+    "notes": "Studio indoor setup preferred"
+  }
+]

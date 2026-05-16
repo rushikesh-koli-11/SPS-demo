@@ -1,0 +1,12 @@
+[
+  {
+    "id": "enq-001",
+    "name": "Arjun Mane",
+    "email": "arjun.mane@example.com",
+    "phone": "9898989898",
+    "service": "Pre-Wedding Films",
+    "message": "Need an evening fort location shoot.",
+    "status": "new",
+    "date": "2026-05-12"
+  }
+]

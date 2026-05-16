@@ -1,0 +1,65 @@
+[
+  {
+    "id": "bill-001",
+    "invoiceNumber": "INV-2026-0001",
+    "billingDate": "2026-05-02",
+    "customerName": "Kunal Joshi",
+    "customerPhone": "9850157441",
+    "purposes": ["Marriage", "Candid Coverage", "Album Printing"],
+    "eventType": "Marriage",
+    "marriageDate": "2026-06-12",
+    "assignedPhotographers": ["Suresh Lakade", "Rahul Shinde"],
+    "lineItems": [
+      {
+        "description": "Wedding Day Full Coverage",
+        "unitPrice": 50000,
+        "quantity": 1
+      },
+      {
+        "description": "Premium Album",
+        "unitPrice": 12000,
+        "quantity": 1
+      }
+    ],
+    "discount": 2000,
+    "taxPercent": 0,
+    "subtotal": 62000,
+    "totalAmount": 60000,
+    "paymentMethod": "Online",
+    "advanceAmount": 20000,
+    "paidAmount": 35000,
+    "balanceAmount": 25000,
+    "deliveryDate": "2026-07-15",
+    "status": "Partially Paid",
+    "notes": "Bride side family highlights requested"
+  },
+  {
+    "id": "bill-002",
+    "invoiceNumber": "INV-2026-0002",
+    "billingDate": "2026-05-10",
+    "customerName": "Vandana Pawar",
+    "customerPhone": "9765331122",
+    "purposes": ["Maternity"],
+    "eventType": "Portrait",
+    "marriageDate": "",
+    "assignedPhotographers": ["Suresh Lakade"],
+    "lineItems": [
+      {
+        "description": "Maternity Studio Session",
+        "unitPrice": 15000,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "taxPercent": 0,
+    "subtotal": 15000,
+    "totalAmount": 15000,
+    "paymentMethod": "Cash",
+    "advanceAmount": 5000,
+    "paidAmount": 5000,
+    "balanceAmount": 10000,
+    "deliveryDate": "2026-05-28",
+    "status": "Advance Received",
+    "notes": "Indoor setup with floral theme"
+  }
+]

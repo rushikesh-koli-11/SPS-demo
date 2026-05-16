@@ -1,0 +1,14 @@
+[
+  {
+    "id": "offer-001",
+    "title": "Summer Wedding Advantage",
+    "description": "Book any wedding package this month and get a complimentary teaser reel.",
+    "active": true
+  },
+  {
+    "id": "offer-002",
+    "title": "Family Portrait Combo",
+    "description": "Flat 15% off on combined maternity and newborn sessions.",
+    "active": true
+  }
+]

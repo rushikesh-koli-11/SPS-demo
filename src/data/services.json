@@ -1,0 +1,56 @@
+[
+  {
+    "id": "srvc-wedding",
+    "title": "Wedding Photography",
+    "description": "Complete wedding day coverage with candid storytelling, ceremonial highlights, and curated cinematic portraits.",
+    "priceStart": 45000,
+    "duration": "Full Day",
+    "icon": "GiBigDiamondRing",
+    "featured": true
+  },
+  {
+    "id": "srvc-prewedding",
+    "title": "Pre-Wedding Films",
+    "description": "Location-based romantic shoots with creative direction, wardrobe planning, and golden-hour videography.",
+    "priceStart": 22000,
+    "duration": "8 Hours",
+    "icon": "FaHeart",
+    "featured": false
+  },
+  {
+    "id": "srvc-maternity",
+    "title": "Maternity Portraits",
+    "description": "Elegant maternity portraits with soft lighting, customized themes, and family-focused compositions.",
+    "priceStart": 12000,
+    "duration": "3 Hours",
+    "icon": "MdOutlineFamilyRestroom",
+    "featured": false
+  },
+  {
+    "id": "srvc-baby",
+    "title": "Baby & Kids Sessions",
+    "description": "Comfort-first infant and kids sessions with playful props, milestone storytelling, and secure indoor setup.",
+    "priceStart": 9000,
+    "duration": "2 Hours",
+    "icon": "FaChild",
+    "featured": false
+  },
+  {
+    "id": "srvc-events",
+    "title": "Corporate & Events",
+    "description": "Professional event photography for conferences, brand launches, and awards with quick delivery workflow.",
+    "priceStart": 18000,
+    "duration": "Half Day",
+    "icon": "MdEventAvailable",
+    "featured": false
+  },
+  {
+    "id": "srvc-retouch",
+    "title": "Premium Retouching",
+    "description": "Fine-detail skin retouching, tonal grading, and cinematic finishing for albums, frames, and digital sharing.",
+    "priceStart": 5000,
+    "duration": "Per Project",
+    "icon": "MdAutoFixHigh",
+    "featured": false
+  }
+]

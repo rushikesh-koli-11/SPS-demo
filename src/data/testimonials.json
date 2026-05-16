@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t-001",
+    "name": "Priya Jagtap",
+    "event": "Wedding",
+    "rating": 5,
+    "message": "Every important moment was captured beautifully. The team was calm, punctual, and incredibly creative.",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "id": "t-002",
+    "name": "Rohit Patil",
+    "event": "Pre-Wedding",
+    "rating": 5,
+    "message": "Suresh sir guided us through every frame and made us feel natural. The final photos looked cinematic.",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "id": "t-003",
+    "name": "Neha Kulkarni",
+    "event": "Maternity",
+    "rating": 5,
+    "message": "Studio lighting, props, and patience were perfect. We now have timeless portraits for our family.",
+    "avatar": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=300&q=80"
+  }
+]

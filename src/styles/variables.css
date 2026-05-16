@@ -1,0 +1,21 @@
+:root {
+  --gold: #c9a84c;
+  --gold-light: #e8c97a;
+  --gold-dim: #7a6230;
+  --black: #080808;
+  --dark: #0f0f0f;
+  --dark2: #161616;
+  --dark3: #1e1e1e;
+  --white: #f5f0e8;
+  --muted: #888888;
+  --border: rgba(201, 168, 76, 0.2);
+  --success: #6dc86d;
+  --danger: #e05555;
+  --info: #6699ff;
+
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-serif: 'Cormorant Garamond', serif;
+  --font-body: 'Inter', sans-serif;
+
+  --container: 1160px;
+}

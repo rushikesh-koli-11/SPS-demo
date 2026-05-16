@@ -1,0 +1,7 @@
+{
+  "monthlyRevenue": [120000, 175000, 230000, 190000, 265000, 310000],
+  "monthLabels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+  "conversionRate": 68,
+  "repeatClients": 42,
+  "averageBookingValue": 51000
+}

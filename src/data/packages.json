@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pkg-signature",
+    "name": "Signature Wedding",
+    "price": 75000,
+    "duration": "2 Days",
+    "deliverables": [
+      "2 Lead Photographers",
+      "Candid + Traditional Coverage",
+      "Highlight Film + Teaser",
+      "Premium Album (40 Pages)",
+      "Cloud Gallery Access"
+    ],
+    "featured": true
+  },
+  {
+    "id": "pkg-classic",
+    "name": "Classic Celebration",
+    "price": 42000,
+    "duration": "1 Day",
+    "deliverables": [
+      "1 Lead Photographer + Assistant",
+      "Ceremony and Family Portraits",
+      "Edited Digital Gallery",
+      "Mini Photo Book",
+      "48 Hour Preview"
+    ],
+    "featured": false
+  },
+  {
+    "id": "pkg-portrait",
+    "name": "Portrait Luxe",
+    "price": 16000,
+    "duration": "4 Hours",
+    "deliverables": [
+      "Studio or Outdoor Session",
+      "Creative Lighting Setup",
+      "20 Retouched Photos",
+      "Wardrobe Styling Guide",
+      "One Framed Print"
+    ],
+    "featured": false
+  }
+]
